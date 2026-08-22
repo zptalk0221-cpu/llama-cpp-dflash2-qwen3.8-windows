@@ -1,0 +1,14 @@
+# Local build output and downloaded source
+build/
+llama.cpp*/
+*.zip
+
+# Model and runtime files
+*.gguf
+*.safetensors
+cublas*.dll
+cudart*.dll
+
+# Local logs and machine-specific settings
+*.log
+local-*.ps1
